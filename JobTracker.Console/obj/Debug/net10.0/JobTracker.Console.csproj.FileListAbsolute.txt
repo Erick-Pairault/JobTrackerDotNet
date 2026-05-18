@@ -1,0 +1,14 @@
+/home/erick/JobTrackerDotNet/JobTracker.Console/bin/Debug/net10.0/JobTracker.Console
+/home/erick/JobTrackerDotNet/JobTracker.Console/bin/Debug/net10.0/JobTracker.Console.deps.json
+/home/erick/JobTrackerDotNet/JobTracker.Console/bin/Debug/net10.0/JobTracker.Console.runtimeconfig.json
+/home/erick/JobTrackerDotNet/JobTracker.Console/bin/Debug/net10.0/JobTracker.Console.dll
+/home/erick/JobTrackerDotNet/JobTracker.Console/bin/Debug/net10.0/JobTracker.Console.pdb
+/home/erick/JobTrackerDotNet/JobTracker.Console/obj/Debug/net10.0/JobTracker.Console.GeneratedMSBuildEditorConfig.editorconfig
+/home/erick/JobTrackerDotNet/JobTracker.Console/obj/Debug/net10.0/JobTracker.Console.AssemblyInfoInputs.cache
+/home/erick/JobTrackerDotNet/JobTracker.Console/obj/Debug/net10.0/JobTracker.Console.AssemblyInfo.cs
+/home/erick/JobTrackerDotNet/JobTracker.Console/obj/Debug/net10.0/JobTracker.Console.csproj.CoreCompileInputs.cache
+/home/erick/JobTrackerDotNet/JobTracker.Console/obj/Debug/net10.0/JobTracker.Console.dll
+/home/erick/JobTrackerDotNet/JobTracker.Console/obj/Debug/net10.0/refint/JobTracker.Console.dll
+/home/erick/JobTrackerDotNet/JobTracker.Console/obj/Debug/net10.0/JobTracker.Console.pdb
+/home/erick/JobTrackerDotNet/JobTracker.Console/obj/Debug/net10.0/JobTracker.Console.genruntimeconfig.cache
+/home/erick/JobTrackerDotNet/JobTracker.Console/obj/Debug/net10.0/ref/JobTracker.Console.dll
